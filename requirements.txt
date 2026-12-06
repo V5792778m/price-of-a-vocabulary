@@ -1,0 +1,19 @@
+# Pinned to the versions these results were produced with, so the notebooks
+# still run after the libraries move on. Phase One and the tokeniser half of
+# Phase Two need nothing beyond this list and no accelerator.
+transformers==5.23.0
+tokenizers==0.23.3
+datasets==5.2.0
+tiktoken==0.14.0
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+
+# Phase Two finetuning and Phase Three quantisation only. These need a GPU and
+# are not installed in the CPU environment that produced the results above.
+# Pin them to whatever the Colab runtime resolves on first install, and record
+# the resolved versions in results/environment.json before training.
+# torch
+# peft
+# accelerate
+# bitsandbytes
