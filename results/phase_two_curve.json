@@ -1,0 +1,63 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B",
+  "corpus": {
+    "documents_in": 2598,
+    "documents_kept": 2578,
+    "documents_dropped_language": 20,
+    "sentences": 119816,
+    "words": 1507789
+  },
+  "merges_learned": 39742,
+  "curve": [
+    {
+      "added": 0,
+      "fertility": 2.512,
+      "premium": 1.9363,
+      "gap_closed": 0.0,
+      "english_change": 0.0,
+      "dholuo_change": 0.0
+    },
+    {
+      "added": 2000,
+      "fertility": 2.4193,
+      "premium": 1.865,
+      "gap_closed": 0.0762,
+      "english_change": -4e-05,
+      "dholuo_change": -0.00132
+    },
+    {
+      "added": 4000,
+      "fertility": 2.4117,
+      "premium": 1.8591,
+      "gap_closed": 0.0825,
+      "english_change": -4e-05,
+      "dholuo_change": -0.00158
+    },
+    {
+      "added": 8000,
+      "fertility": 2.4042,
+      "premium": 1.8533,
+      "gap_closed": 0.0886,
+      "english_change": -7e-05,
+      "dholuo_change": -0.00333
+    },
+    {
+      "added": 12000,
+      "fertility": 2.3998,
+      "premium": 1.8501,
+      "gap_closed": 0.0921,
+      "english_change": -0.00014,
+      "dholuo_change": -0.00349
+    },
+    {
+      "added": 16000,
+      "fertility": 2.398,
+      "premium": 1.849,
+      "gap_closed": 0.0933,
+      "english_change": -0.00029,
+      "dholuo_change": -0.00361
+    }
+  ],
+  "kiswahili_only_ceiling_fertility": 1.3374,
+  "note": "Extension grafts learned merges onto the base merge table. See the README for three implementation traps, each of which produces a plausible wrong answer rather than an error."
+}

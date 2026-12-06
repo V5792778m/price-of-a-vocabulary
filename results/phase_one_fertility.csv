@@ -1,0 +1,22 @@
+tokeniser,role,language,tokens,fertility,fertility_lo,fertility_hi,premium,premium_lo,premium_hi,bytes_per_token
+Qwen2.5-0.5B,candidate base model,English,27621,1.2612,1.2501,1.2727,1.0,1.0,1.0,4.7824
+Qwen2.5-0.5B,candidate base model,Kiswahili,53483,2.512,2.4955,2.5286,1.9363,1.9168,1.9565,2.5861
+Qwen2.5-0.5B,candidate base model,Dholuo,49913,2.0497,2.036,2.0639,1.8071,1.7847,1.8294,2.7628
+Llama-3.2-1B,candidate base model,English,27171,1.2406,1.2312,1.2503,1.0,1.0,1.0,4.8617
+Llama-3.2-1B,candidate base model,Kiswahili,52462,2.464,2.4478,2.4803,1.9308,1.912,1.95,2.6364
+Llama-3.2-1B,candidate base model,Dholuo,49277,2.0236,2.0103,2.037,1.8136,1.7914,1.836,2.7985
+BLOOM-560m,candidate base model,English,27416,1.2518,1.2427,1.261,1.0,1.0,1.0,4.8182
+BLOOM-560m,candidate base model,Kiswahili,34118,1.6025,1.5897,1.6154,1.2445,1.2333,1.2558,4.0539
+BLOOM-560m,candidate base model,Dholuo,45775,1.8798,1.8672,1.8925,1.6696,1.6492,1.6899,3.0126
+AfroXLMR,fitted to African languages,English,30661,1.4,1.3887,1.4114,1.0,1.0,1.0,4.3083
+AfroXLMR,fitted to African languages,Kiswahili,35572,1.6708,1.6582,1.6835,1.1602,1.1506,1.17,3.8882
+AfroXLMR,fitted to African languages,Dholuo,46263,1.8998,1.8868,1.9127,1.5089,1.4907,1.5269,2.9808
+AfriMT5-swa,fitted to African languages,English,33791,1.5429,1.5318,1.554,1.0,1.0,1.0,3.9092
+AfriMT5-swa,fitted to African languages,Kiswahili,41995,1.9724,1.9608,1.9842,1.2428,1.2319,1.2538,3.2935
+AfriMT5-swa,fitted to African languages,Dholuo,47476,1.9497,1.9372,1.9624,1.405,1.388,1.422,2.9046
+GPT-4o (o200k),commercial reference,English,26873,1.227,1.2181,1.236,1.0,1.0,1.0,4.9156
+GPT-4o (o200k),commercial reference,Kiswahili,39924,1.8752,1.8619,1.8888,1.4857,1.4718,1.4997,3.4643
+GPT-4o (o200k),commercial reference,Dholuo,45035,1.8494,1.8374,1.8616,1.6758,1.6556,1.6964,3.0621
+GPT-4 (cl100k),commercial reference,English,27182,1.2411,1.2317,1.2509,1.0,1.0,1.0,4.8597
+GPT-4 (cl100k),commercial reference,Kiswahili,53119,2.4949,2.4787,2.5115,1.9542,1.935,1.974,2.6038
+GPT-4 (cl100k),commercial reference,Dholuo,49518,2.0335,2.0201,2.0469,1.8217,1.7994,1.8442,2.7849
